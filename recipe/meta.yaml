@@ -59,6 +59,7 @@ about:
 
 extra:
   recipe-maintainers:
+    - Gattocrucco
     - conda-forge/r
 
 # Package: dbarts
