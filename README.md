@@ -246,5 +246,6 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@Gattocrucco](https://github.com/Gattocrucco/)
 * [@conda-forge/r](https://github.com/orgs/conda-forge/teams/r/)
 
